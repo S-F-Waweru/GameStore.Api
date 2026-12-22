@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# Local SQLite databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
